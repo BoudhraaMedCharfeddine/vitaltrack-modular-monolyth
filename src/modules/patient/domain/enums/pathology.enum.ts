@@ -1,0 +1,6 @@
+export enum Pathology {
+  DIABETES = 'DIABETES',
+  HYPERTENSION = 'HYPERTENSION',
+  OBESITY = 'OBESITY',
+  ASTHMA = 'ASTHMA',
+}
